@@ -1,0 +1,1 @@
+{"name":"snow-pos","private":true,"type":"module","scripts":{"dev":"vite","build":"(cp ../docs/config.js public/config.js || true) && vite build"},"dependencies":{"qrcode":"^1.5.4","react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"@vitejs/plugin-react":"^6.4.0","vite":"^8.4.6"}}
